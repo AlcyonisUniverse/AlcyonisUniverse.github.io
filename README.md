@@ -19,7 +19,7 @@
 
 * [Октавиус](oktavius.md)
 
-* [Сайлас](sailas.md)
+* [Сайлас](silas.md)
 
 * Капелла
 * Роза
@@ -44,4 +44,5 @@
 * TikTok автора: https://tiktok.com/@chichithedeer
 * Контакт для связи (телеграм): @DeerChiChi 
 * Официальная почта: alcyonisuniverse@gmail.com
+#
 > **© 2018–2026 Charlie Kowtian / ChiYesu. Вселенная «Alcyonis Universe». Все права защищены.**
