@@ -34,7 +34,7 @@
 * Зари
 * Мари
 
-#
+
 # 📜 Навигация и официальные ресурсы
 
 * [Правила использования контента](copyright.md)
@@ -43,5 +43,5 @@
 * Telegram-канал автора: https://t.me/HouseoftheCreator
 * TikTok автора: https://tiktok.com/@chichithedeer
 * Контакт для связи (телеграм): @DeerChiChi 
-* Офицальная почта: alcyonisuniverse@gmail.com
+* Официальная почта: alcyonisuniverse@gmail.com
 > **© 2018–2026 Charlie Kowtian / ChiYesu. Вселенная «Alcyonis Universe». Все права защищены.**
