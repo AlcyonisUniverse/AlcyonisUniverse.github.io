@@ -17,7 +17,7 @@
 
 * [Моза](moza.md)
 
-* [Октавиус](oktavius.md)
+* [Октавиус](octavius.md)
 
 * [Сайлас](silas.md)
 
@@ -45,4 +45,5 @@
 * Контакт для связи (телеграм): @DeerChiChi 
 * Официальная почта: alcyonisuniverse@gmail.com
 #
+
 > **© 2018–2026 Charlie Kowtian / ChiYesu. Вселенная «Alcyonis Universe». Все права защищены.**
