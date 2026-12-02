@@ -39,4 +39,4 @@
 
 # 
 
-> **© 2018–2026 Charlie Kowtian / ChiYesu. Вселенная «Alcyonis Universe». Все права защищены.**
+> **© 2018–2026 Charlie Kowtian (ChiYesu). Вселенная «Alcyonis Universe». Все права защищены.**
